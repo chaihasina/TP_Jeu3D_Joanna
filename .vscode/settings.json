@@ -60,14 +60,14 @@
         "*.asset": "yaml",
         "*.meta": "yaml",
         "*.prefab": "yaml",
-        "*.unity": "yaml",
+        "*.unity": "yaml"
     },
     "explorer.fileNesting.enabled": true,
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "TP_Jeu3D.slnx",
+    "dotnet.defaultSolution": "TP_Jeu3D_Joanna.slnx",
     "csharp-dev-tools.solutionViewer.selectedWorkspaceSolutions": [
         "TP_Jeu3D.slnx"
     ]
