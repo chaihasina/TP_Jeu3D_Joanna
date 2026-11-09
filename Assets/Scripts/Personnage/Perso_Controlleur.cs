@@ -17,9 +17,7 @@ public class Perso_Controlleur : MonoBehaviour
          [Header("Déplacement")]
         [SerializeField] InputAction marcheAction;
         [SerializeField] InputAction AccAction;
-        [SerializeField] InputAction dashAction;
         [SerializeField] InputAction interactAction;
-        [SerializeField] InputAction SurpriseAction;
         
             [Header("Calcul déplacements")]
     Vector3 deplacementTotal = Vector3.zero; // Le déplacement total du joueur, combinant le mouvement, la gravité et les forces spéciales
@@ -40,17 +38,13 @@ public class Perso_Controlleur : MonoBehaviour
     {
         marcheAction.Enable();
         AccAction.Enable();
-        dashAction.Enable();
         interactAction.Enable();
-        SurpriseAction.Enable();
     }
     void OnDisable()
     {
         marcheAction.Disable();
         AccAction.Disable();
-        dashAction.Disable();
         interactAction.Disable();
-        SurpriseAction.Disable();
     }
 
     
@@ -71,11 +65,9 @@ public class Perso_Controlleur : MonoBehaviour
         deplacementTotal = Vector3.zero;
 
         Vector2 deplacementInput = marcheAction.ReadValue<Vector2>();
-        bool dashInput = dashAction.WasPressedThisFrame();
-        bool accelerationInput = AccAction.IsPressed();
+        bool dashInput = AccAction.WasPressedThisFrame();
 
-        float vitesse = accelerationInput ? vitesseDeplacement * 2f : vitesseDeplacement;
-        deplacementGeneral = transform.forward * deplacementInput.y * vitesse;
+        deplacementGeneral = transform.forward * deplacementInput.y * vitesseDeplacement;
         transform.Rotate(Vector3.up * deplacementInput.x * vitesseRotation * Time.deltaTime);
 
         if (dashInput && !dashEnCours)
@@ -105,7 +97,7 @@ public class Perso_Controlleur : MonoBehaviour
         if (animator != null)
         {
             float vitesseAnimation = deplacementInput.magnitude;
-            if (accelerationInput || dashEnCours)
+            if (dashEnCours)
             {
                 vitesseAnimation = 6f;
             }
