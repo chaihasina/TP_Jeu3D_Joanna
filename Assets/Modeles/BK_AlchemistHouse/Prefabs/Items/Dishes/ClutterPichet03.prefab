@@ -22,7 +22,6 @@ GameObject:
   - component: {fileID: 33307260418374354}
   - component: {fileID: 23520658162977584}
   - component: {fileID: 64527121238563490}
-  - component: {fileID: 54243892154557376}
   m_Layer: 0
   m_Name: ClutterPichet03
   m_TagString: Untagged
@@ -82,21 +81,6 @@ MeshFilter:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1285755173561032}
   m_Mesh: {fileID: 4300000, guid: 38c602a6dd68c7645810280a021094d9, type: 3}
---- !u!54 &54243892154557376
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1285755173561032}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!64 &64527121238563490
 MeshCollider:
   m_ObjectHideFlags: 1

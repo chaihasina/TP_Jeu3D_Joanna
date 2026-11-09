@@ -6,6 +6,7 @@ TagManager:
   tags:
   - journal
   - interactif
+  - teleport
   layers:
   - Default
   - TransparentFX

@@ -2,28 +2,29 @@ using UnityEngine;
 
 public class Lumiere_Clignotante_Random : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    private Light lumiere;
+    Light lumiere;
+    float intensiteCible;
 
     public float minIntens = 0.2f;
     public float maxIntens = 5.0f;
     public float ClignRapidite = 1.5f;
+    public float dureeTransition = 0.25f;
 
     void Start()
     {
         lumiere = GetComponent<Light>();
-        InvokeRepeating(nameof(Clignote), 0f, ClignRapidite);
+        intensiteCible = lumiere.intensity;
+        InvokeRepeating(nameof(Clignote), 0f, Mathf.Max(ClignRapidite, 0.01f));
     }
 
-    // Update is called once per frame
     void Update()
     {
+        float progression = Time.deltaTime / Mathf.Max(dureeTransition, 0.01f);
+        lumiere.intensity = Mathf.Lerp(lumiere.intensity, intensiteCible, progression);
     }
 
-    private void Clignote()
+    void Clignote()
     {
-        float IntensAleatoire = Random.Range(minIntens, maxIntens);
-        lumiere.intensity = IntensAleatoire;
-        
+        intensiteCible = Random.Range(minIntens, maxIntens);
     }
 }

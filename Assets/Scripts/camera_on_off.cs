@@ -8,7 +8,7 @@ public class camera : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") || other.GetComponentInParent<Perso_Controlleur>() != null)
         {
             if (cameraAllumee != null) cameraAllumee.Priority = 20;
             if (cameraDesactivee != null) cameraDesactivee.Priority = 10;

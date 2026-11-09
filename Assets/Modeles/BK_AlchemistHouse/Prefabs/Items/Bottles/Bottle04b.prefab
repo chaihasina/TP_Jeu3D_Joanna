@@ -22,7 +22,6 @@ GameObject:
   - component: {fileID: 33260298951639998}
   - component: {fileID: 23231539622029492}
   - component: {fileID: 64146341632887118}
-  - component: {fileID: 54805455281326046}
   m_Layer: 0
   m_Name: Bottle04b
   m_TagString: Untagged
@@ -84,21 +83,6 @@ MeshFilter:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1344442681298284}
   m_Mesh: {fileID: 4300002, guid: 63549bf603a76da4ebeecdcf94411563, type: 3}
---- !u!54 &54805455281326046
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1344442681298284}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!64 &64146341632887118
 MeshCollider:
   m_ObjectHideFlags: 1

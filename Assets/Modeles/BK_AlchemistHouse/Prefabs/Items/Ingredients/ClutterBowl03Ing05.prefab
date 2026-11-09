@@ -22,7 +22,6 @@ GameObject:
   - component: {fileID: 33163139590906482}
   - component: {fileID: 23346152129818812}
   - component: {fileID: 64744950511306394}
-  - component: {fileID: 54328073576985868}
   m_Layer: 0
   m_Name: ClutterBowl03Ing05
   m_TagString: Untagged
@@ -159,21 +158,6 @@ MeshFilter:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1503047457700306}
   m_Mesh: {fileID: 4300000, guid: 14ebfffb0e8f94643837352c7d272c27, type: 3}
---- !u!54 &54328073576985868
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1038934598534082}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!64 &64744950511306394
 MeshCollider:
   m_ObjectHideFlags: 1

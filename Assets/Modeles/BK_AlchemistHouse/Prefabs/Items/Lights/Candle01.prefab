@@ -22,7 +22,6 @@ GameObject:
   - component: {fileID: 33779345380641932}
   - component: {fileID: 23735442534501952}
   - component: {fileID: 64058671968768638}
-  - component: {fileID: 54765271615074284}
   m_Layer: 0
   m_Name: Candle01
   m_TagString: Untagged
@@ -82,21 +81,6 @@ MeshFilter:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1615513297634534}
   m_Mesh: {fileID: 4300000, guid: af67691b675f49b42afff7084e88cef6, type: 3}
---- !u!54 &54765271615074284
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1615513297634534}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!64 &64058671968768638
 MeshCollider:
   m_ObjectHideFlags: 1

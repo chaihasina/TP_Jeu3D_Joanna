@@ -21,7 +21,6 @@ GameObject:
   - component: {fileID: 4998836943336906}
   - component: {fileID: 33960524160370300}
   - component: {fileID: 23804859514202228}
-  - component: {fileID: 54623548037630414}
   - component: {fileID: 65108478941404628}
   m_Layer: 0
   m_Name: Book06c (23)
@@ -40,7 +39,6 @@ GameObject:
   - component: {fileID: 4153455625802748}
   - component: {fileID: 33303282770930974}
   - component: {fileID: 23287193483327152}
-  - component: {fileID: 54174888704949054}
   - component: {fileID: 65094209452943342}
   m_Layer: 0
   m_Name: Book12 (14)
@@ -59,7 +57,6 @@ GameObject:
   - component: {fileID: 4177019399823602}
   - component: {fileID: 33426912863835250}
   - component: {fileID: 23624612879559584}
-  - component: {fileID: 54126456844256394}
   - component: {fileID: 65654988717020762}
   m_Layer: 0
   m_Name: Book06 (4)
@@ -79,7 +76,6 @@ GameObject:
   - component: {fileID: 33439363976779378}
   - component: {fileID: 23934338424940346}
   - component: {fileID: 65036589411895320}
-  - component: {fileID: 54056315321762280}
   m_Layer: 0
   m_Name: Book14 (4)
   m_TagString: Untagged
@@ -97,7 +93,6 @@ GameObject:
   - component: {fileID: 4749057653269662}
   - component: {fileID: 33639217497979294}
   - component: {fileID: 23010929538203124}
-  - component: {fileID: 54468144896231274}
   - component: {fileID: 65004917596544926}
   m_Layer: 0
   m_Name: Book04 (8)
@@ -116,7 +111,6 @@ GameObject:
   - component: {fileID: 4634823559902888}
   - component: {fileID: 33747037991822898}
   - component: {fileID: 23187654012671210}
-  - component: {fileID: 54967158447614282}
   - component: {fileID: 65965480386339186}
   m_Layer: 0
   m_Name: Book09 (6)
@@ -135,7 +129,6 @@ GameObject:
   - component: {fileID: 4988830607896060}
   - component: {fileID: 33483966391717024}
   - component: {fileID: 23150592796646646}
-  - component: {fileID: 54764626808509480}
   - component: {fileID: 65931989009796112}
   m_Layer: 0
   m_Name: Book02 (5)
@@ -154,7 +147,6 @@ GameObject:
   - component: {fileID: 4388773277561860}
   - component: {fileID: 33399659525458966}
   - component: {fileID: 23087709262345386}
-  - component: {fileID: 54021271763679836}
   - component: {fileID: 65813913781063490}
   m_Layer: 0
   m_Name: Book05b (10)
@@ -174,7 +166,6 @@ GameObject:
   - component: {fileID: 33063123953608582}
   - component: {fileID: 23462523249468926}
   - component: {fileID: 65953237126698146}
-  - component: {fileID: 54405228941745052}
   m_Layer: 0
   m_Name: Book13 (5)
   m_TagString: Untagged
@@ -193,7 +184,6 @@ GameObject:
   - component: {fileID: 33105242192077800}
   - component: {fileID: 23828967091406558}
   - component: {fileID: 65210459173816468}
-  - component: {fileID: 54056643179240472}
   m_Layer: 0
   m_Name: Book04 (24)
   m_TagString: Untagged
@@ -211,7 +201,6 @@ GameObject:
   - component: {fileID: 4475111352577080}
   - component: {fileID: 33017305772917040}
   - component: {fileID: 23564065731794332}
-  - component: {fileID: 54430850750845604}
   - component: {fileID: 65217736146522710}
   m_Layer: 0
   m_Name: Book07 (5)
@@ -230,7 +219,6 @@ GameObject:
   - component: {fileID: 4674535648755838}
   - component: {fileID: 33626432782973502}
   - component: {fileID: 23083342843370906}
-  - component: {fileID: 54364723957219066}
   - component: {fileID: 65046498347798230}
   m_Layer: 0
   m_Name: Book06c (24)
@@ -249,7 +237,6 @@ GameObject:
   - component: {fileID: 4425239288520164}
   - component: {fileID: 33561252945451870}
   - component: {fileID: 23306975989632260}
-  - component: {fileID: 54064003118615186}
   - component: {fileID: 65923167095186678}
   m_Layer: 0
   m_Name: Book06c (25)
@@ -269,7 +256,6 @@ GameObject:
   - component: {fileID: 33716717775051030}
   - component: {fileID: 23819581560039350}
   - component: {fileID: 65589406640623060}
-  - component: {fileID: 54975371985497726}
   m_Layer: 0
   m_Name: Book10 (23)
   m_TagString: Untagged
@@ -287,7 +273,6 @@ GameObject:
   - component: {fileID: 4390080911096230}
   - component: {fileID: 33560625263904320}
   - component: {fileID: 23040039931172638}
-  - component: {fileID: 54038813536910474}
   - component: {fileID: 65234101354331212}
   m_Layer: 0
   m_Name: Book06 (3)
@@ -306,7 +291,6 @@ GameObject:
   - component: {fileID: 4680034895429552}
   - component: {fileID: 33633959718591624}
   - component: {fileID: 23531729550907382}
-  - component: {fileID: 54804930098422056}
   - component: {fileID: 65496720255101152}
   m_Layer: 0
   m_Name: Book02 (3)
@@ -326,7 +310,6 @@ GameObject:
   - component: {fileID: 33687791965082192}
   - component: {fileID: 23120509862236386}
   - component: {fileID: 65779613242681478}
-  - component: {fileID: 54887011951812766}
   m_Layer: 0
   m_Name: Book04 (22)
   m_TagString: Untagged
@@ -345,7 +328,6 @@ GameObject:
   - component: {fileID: 33310934451414304}
   - component: {fileID: 23569296218379222}
   - component: {fileID: 65918579442543992}
-  - component: {fileID: 54300732003303452}
   m_Layer: 0
   m_Name: Book06b (21)
   m_TagString: Untagged
@@ -363,7 +345,6 @@ GameObject:
   - component: {fileID: 4960765029498244}
   - component: {fileID: 33064730405125624}
   - component: {fileID: 23532089919018904}
-  - component: {fileID: 54307290428049342}
   - component: {fileID: 65399079028845822}
   m_Layer: 0
   m_Name: Book04 (7)
@@ -382,7 +363,6 @@ GameObject:
   - component: {fileID: 4785029856414740}
   - component: {fileID: 33084171642469578}
   - component: {fileID: 23026032449256468}
-  - component: {fileID: 54918497595658276}
   - component: {fileID: 65733476884184518}
   m_Layer: 0
   m_Name: Book09 (3)
@@ -416,7 +396,6 @@ GameObject:
   - component: {fileID: 4750131999059700}
   - component: {fileID: 33503069968249776}
   - component: {fileID: 23693716718774190}
-  - component: {fileID: 54463652599364040}
   - component: {fileID: 65169629162617658}
   m_Layer: 0
   m_Name: Book02 (4)
@@ -436,7 +415,6 @@ GameObject:
   - component: {fileID: 33215905237982380}
   - component: {fileID: 23866168538619812}
   - component: {fileID: 65876375621594036}
-  - component: {fileID: 54546058150968392}
   m_Layer: 0
   m_Name: Book04 (25)
   m_TagString: Untagged
@@ -455,7 +433,6 @@ GameObject:
   - component: {fileID: 33481761654690736}
   - component: {fileID: 23180474093804420}
   - component: {fileID: 65657717341410666}
-  - component: {fileID: 54764965843509976}
   m_Layer: 0
   m_Name: Book07 (20)
   m_TagString: Untagged
@@ -474,7 +451,6 @@ GameObject:
   - component: {fileID: 33633329211083910}
   - component: {fileID: 23085059086253276}
   - component: {fileID: 65079864644185632}
-  - component: {fileID: 54740121628335414}
   m_Layer: 0
   m_Name: Book04 (23)
   m_TagString: Untagged
@@ -493,7 +469,6 @@ GameObject:
   - component: {fileID: 33585125815618412}
   - component: {fileID: 23144846869279500}
   - component: {fileID: 65126668616469640}
-  - component: {fileID: 54753400420877870}
   m_Layer: 0
   m_Name: Book06c (22)
   m_TagString: Untagged
@@ -511,7 +486,6 @@ GameObject:
   - component: {fileID: 4849393987153144}
   - component: {fileID: 33132785173830248}
   - component: {fileID: 23191304323492058}
-  - component: {fileID: 54393107750572894}
   - component: {fileID: 65264683890889326}
   m_Layer: 0
   m_Name: Book11 (10)
@@ -531,7 +505,6 @@ GameObject:
   - component: {fileID: 33402810000662102}
   - component: {fileID: 23721230458111520}
   - component: {fileID: 65165927369359394}
-  - component: {fileID: 54420799636684800}
   m_Layer: 0
   m_Name: Book09d (13)
   m_TagString: Untagged
@@ -1983,411 +1956,6 @@ MeshFilter:
   m_PrefabInternal: {fileID: 100100000}
   m_GameObject: {fileID: 1023856266142834}
   m_Mesh: {fileID: 4300000, guid: 60694673404b80d45920d4cb862f845a, type: 3}
---- !u!54 &54021271763679836
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1163580363898132}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54038813536910474
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1327045449220202}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54056315321762280
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1096897866677292}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54056643179240472
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1173485441240436}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54064003118615186
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1285199991664330}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54126456844256394
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1085390053206382}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54174888704949054
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1084565596287152}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54300732003303452
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1538503635007218}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54307290428049342
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1577744127943178}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54364723957219066
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1281280048985916}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54393107750572894
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1951341785613106}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54405228941745052
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1165488443158078}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54420799636684800
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1975334284324218}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54430850750845604
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1253244490168342}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54463652599364040
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1687104125267382}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54468144896231274
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1121047584129102}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54546058150968392
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1729580012093722}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54623548037630414
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1023856266142834}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54740121628335414
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1869305890053948}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54753400420877870
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1882785651439156}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54764626808509480
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1156333823043790}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54764965843509976
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1806911915542680}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54804930098422056
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1441736242013012}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54887011951812766
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1494199555605984}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54918497595658276
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1640676097570578}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54967158447614282
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1130318673371934}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!54 &54975371985497726
-Rigidbody:
-  m_ObjectHideFlags: 1
-  m_PrefabParentObject: {fileID: 0}
-  m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1302855282212152}
-  serializedVersion: 2
-  m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!65 &65004917596544926
 BoxCollider:
   m_ObjectHideFlags: 1

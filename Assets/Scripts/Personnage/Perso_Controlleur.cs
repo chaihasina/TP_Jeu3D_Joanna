@@ -32,6 +32,7 @@ public class Perso_Controlleur : MonoBehaviour
     CharacterController characterController;
     Animator animator;
     bool dashEnCours;
+    bool defaiteEnCours;
     float vitesseVerticale;
 
  void OnEnable()
@@ -57,7 +58,7 @@ public class Perso_Controlleur : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (characterController == null)
+        if (defaiteEnCours)
         {
             return;
         }
@@ -67,7 +68,7 @@ public class Perso_Controlleur : MonoBehaviour
         Vector2 deplacementInput = marcheAction.ReadValue<Vector2>();
         bool dashInput = AccAction.WasPressedThisFrame();
 
-        deplacementGeneral = transform.forward * deplacementInput.y * vitesseDeplacement;
+        deplacementGeneral = -transform.forward * deplacementInput.y * vitesseDeplacement;
         transform.Rotate(Vector3.up * deplacementInput.x * vitesseRotation * Time.deltaTime);
 
         if (dashInput && !dashEnCours)
@@ -94,22 +95,19 @@ public class Perso_Controlleur : MonoBehaviour
         deplacementTotal = deplacementGeneral + deplacementGravite + deplacementSpecial;
         characterController.Move(deplacementTotal * Time.deltaTime);
 
-        if (animator != null)
+        float vitesseAnimation = deplacementInput.magnitude;
+        if (dashEnCours)
         {
-            float vitesseAnimation = deplacementInput.magnitude;
-            if (dashEnCours)
-            {
-                vitesseAnimation = 6f;
-            }
-            animator.SetFloat("vitesse", vitesseAnimation);
+            vitesseAnimation = 6f;
         }
+        animator.SetFloat("vitesse", vitesseAnimation);
     }
 
     IEnumerator FaireDash()
     {
         dashEnCours = true;
         float temps = 0f;
-        Vector3 direction = transform.forward;
+        Vector3 direction = -transform.forward;
 
         while (temps < dureeDash)
         {
@@ -119,5 +117,24 @@ public class Perso_Controlleur : MonoBehaviour
         }
 
         dashEnCours = false;
+    }
+
+    public IEnumerator JouerDefaite()
+    {
+        if (defaiteEnCours)
+        {
+            yield break;
+        }
+
+        defaiteEnCours = true;
+        marcheAction.Disable();
+        AccAction.Disable();
+        interactAction.Disable();
+
+        characterController.enabled = false;
+
+        animator.ResetTrigger("perdu");
+        animator.SetTrigger("perdu");
+        yield return new WaitForSecondsRealtime(7f);
     }
 }
