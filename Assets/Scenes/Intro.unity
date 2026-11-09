@@ -3749,7 +3749,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Lumiere_Clignotante_Random
   minIntens: 0.2
   maxIntens: 5
-  ClignRapidite: 1.5
+  ClignRapidite: 0.1
+  dureeTransition: 0.25
 --- !u!1001 &1538230141
 PrefabInstance:
   m_ObjectHideFlags: 0

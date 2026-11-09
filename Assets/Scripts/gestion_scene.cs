@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public enum EtatJeu
 {
@@ -25,16 +26,17 @@ public class gestion_scene : MonoBehaviour
             return;
         }
 
-        etat = EtatJeu.menu;
     }
 
     public void CommencerJeu()
     {
         etat = EtatJeu.jeu;
+        SceneManager.LoadScene("J_1");
     }
 
     public void TerminerJeu()
     {
         etat = EtatJeu.fin;
+        SceneManager.LoadScene("Intro");
     }
 }
