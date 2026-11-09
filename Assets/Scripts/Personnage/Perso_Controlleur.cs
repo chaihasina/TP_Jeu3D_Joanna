@@ -68,8 +68,11 @@ public class Perso_Controlleur : MonoBehaviour
         Vector2 deplacementInput = marcheAction.ReadValue<Vector2>();
         bool dashInput = AccAction.WasPressedThisFrame();
 
-        deplacementGeneral = -transform.forward * deplacementInput.y * vitesseDeplacement;
-        transform.Rotate(Vector3.up * deplacementInput.x * vitesseRotation * Time.deltaTime);
+        deplacementGeneral = transform.forward * deplacementInput.y * vitesseDeplacement;
+        transform.RotateAround(
+            characterController.bounds.center,
+            Vector3.up,
+            deplacementInput.x * vitesseRotation * Time.deltaTime);
 
         if (dashInput && !dashEnCours)
         {
@@ -100,14 +103,14 @@ public class Perso_Controlleur : MonoBehaviour
         {
             vitesseAnimation = 6f;
         }
-        animator.SetFloat("vitesse", vitesseAnimation);
+        animator.SetFloat("vitesse", vitesseAnimation, 0.12f, Time.deltaTime);
     }
 
     IEnumerator FaireDash()
     {
         dashEnCours = true;
         float temps = 0f;
-        Vector3 direction = -transform.forward;
+        Vector3 direction = transform.forward;
 
         while (temps < dureeDash)
         {

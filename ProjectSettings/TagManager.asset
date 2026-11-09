@@ -7,6 +7,9 @@ TagManager:
   - journal
   - interactif
   - teleport
+  - joueur
+  - arrive
+  - maison
   layers:
   - Default
   - TransparentFX

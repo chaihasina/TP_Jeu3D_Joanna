@@ -502,7 +502,7 @@ GameObject:
   - component: {fileID: 5086913963287404153}
   - component: {fileID: 5053221363031636285}
   m_Layer: 0
-  m_Name: Plane (2)
+  m_Name: porte
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

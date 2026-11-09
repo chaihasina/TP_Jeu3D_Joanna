@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 
 public class Minuteur : MonoBehaviour
 {
-    const float dureeMaximale = 12f * 60f;
+    const float dureeMaximale = 4f * 60f;
     float tempsEcoule;
     TextMeshProUGUI texte;
     bool defaite;

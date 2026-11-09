@@ -77,6 +77,14 @@ public class VolumetricLight : MonoBehaviour
     /// </summary>
     void Start() 
     {
+        Shader shader = Shader.Find("Sandbox/VolumetricLight");
+        if (shader == null)
+        {
+            Debug.LogWarning("Sandbox/VolumetricLight is missing; volumetric lighting is disabled.", this);
+            enabled = false;
+            return;
+        }
+
 #if UNITY_5_5_OR_NEWER
         if (SystemInfo.graphicsDeviceType == GraphicsDeviceType.Direct3D11 || SystemInfo.graphicsDeviceType == GraphicsDeviceType.Direct3D12 ||
             SystemInfo.graphicsDeviceType == GraphicsDeviceType.Metal || SystemInfo.graphicsDeviceType == GraphicsDeviceType.PlayStation4 ||
@@ -104,9 +112,6 @@ public class VolumetricLight : MonoBehaviour
         else
             _light.AddCommandBuffer(LightEvent.AfterShadowMap, _commandBuffer);
 
-        Shader shader = Shader.Find("Sandbox/VolumetricLight");
-        if (shader == null)
-            throw new Exception("Critical Error: \"Sandbox/VolumetricLight\" shader is missing. Make sure it is included in \"Always Included Shaders\" in ProjectSettings/Graphics.");
         _material = new Material(shader); // new Material(VolumetricLightRenderer.GetLightMaterial());
     }
 

@@ -177,7 +177,11 @@ public class VolumetricLightRenderer : MonoBehaviour
         {
             shader = Shader.Find("Sandbox/VolumetricLight");
             if (shader == null)
-                throw new Exception("Critical Error: \"Sandbox/VolumetricLight\" shader is missing. Make sure it is included in \"Always Included Shaders\" in ProjectSettings/Graphics.");
+            {
+                Debug.LogWarning("Sandbox/VolumetricLight is missing; volumetric lighting is disabled.", this);
+                enabled = false;
+                return;
+            }
             _lightMaterial = new Material(shader);
         }
 
