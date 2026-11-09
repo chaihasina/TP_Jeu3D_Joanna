@@ -1,16 +1,40 @@
 using UnityEngine;
 
+public enum EtatJeu
+{
+    menu,
+    jeu,
+    fin
+}
+
 public class gestion_scene : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    
+    public static gestion_scene instance;
+    public EtatJeu etat;
+
+    void Awake()
     {
-        
+        if (instance == null)
+        {
+            instance = this;
+        }
+        else
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        etat = EtatJeu.menu;
     }
 
-    // Update is called once per frame
-    void Update()
+    public void CommencerJeu()
     {
-        
+        etat = EtatJeu.jeu;
+    }
+
+    public void TerminerJeu()
+    {
+        etat = EtatJeu.fin;
     }
 }

@@ -5,6 +5,15 @@ using System.Collections;
 
 public class Perso_Controlleur : MonoBehaviour
 {
+    [Header("Dash")]
+    [SerializeField] float vitesseDash = 15f;
+    [SerializeField] float dureeDash = 0.15f;
+
+    [Header("Déplacement")]
+    [SerializeField] float vitesseDeplacement = 5f;
+    [SerializeField] float vitesseRotation = 200f;
+    [SerializeField] float gravite = -9.81f;
+
          [Header("Déplacement")]
         [SerializeField] InputAction marcheAction;
         [SerializeField] InputAction AccAction;
@@ -24,6 +33,8 @@ public class Perso_Controlleur : MonoBehaviour
    // InteractionJoueur interactionJoueur;
     CharacterController characterController;
     Animator animator;
+    bool dashEnCours;
+    float vitesseVerticale;
 
  void OnEnable()
     {
@@ -45,12 +56,76 @@ public class Perso_Controlleur : MonoBehaviour
     
     void Start()
     {
-        
+        characterController = GetComponent<CharacterController>();
+        animator = GetComponentInChildren<Animator>();
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        if (characterController == null)
+        {
+            return;
+        }
+
+        deplacementTotal = Vector3.zero;
+
+        Vector2 deplacementInput = marcheAction.ReadValue<Vector2>();
+        bool dashInput = dashAction.WasPressedThisFrame();
+        bool accelerationInput = AccAction.IsPressed();
+
+        float vitesse = accelerationInput ? vitesseDeplacement * 2f : vitesseDeplacement;
+        deplacementGeneral = transform.forward * deplacementInput.y * vitesse;
+        transform.Rotate(Vector3.up * deplacementInput.x * vitesseRotation * Time.deltaTime);
+
+        if (dashInput && !dashEnCours)
+        {
+            StartCoroutine(FaireDash());
+        }
+
+        if (dashEnCours)
+        {
+            deplacementGeneral = Vector3.zero;
+        }
+
+        if (characterController.isGrounded && vitesseVerticale < 0f)
+        {
+            vitesseVerticale = -2f;
+        }
+        else
+        {
+            vitesseVerticale += gravite * Time.deltaTime;
+        }
+
+        deplacementGravite = Vector3.up * vitesseVerticale;
+        deplacementSpecial = Vector3.zero;
+        deplacementTotal = deplacementGeneral + deplacementGravite + deplacementSpecial;
+        characterController.Move(deplacementTotal * Time.deltaTime);
+
+        if (animator != null)
+        {
+            float vitesseAnimation = deplacementInput.magnitude;
+            if (accelerationInput || dashEnCours)
+            {
+                vitesseAnimation = 6f;
+            }
+            animator.SetFloat("vitesse", vitesseAnimation);
+        }
+    }
+
+    IEnumerator FaireDash()
+    {
+        dashEnCours = true;
+        float temps = 0f;
+        Vector3 direction = transform.forward;
+
+        while (temps < dureeDash)
+        {
+            characterController.Move(direction * vitesseDash * Time.deltaTime);
+            temps += Time.deltaTime;
+            yield return null;
+        }
+
+        dashEnCours = false;
     }
 }
