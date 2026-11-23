@@ -67,7 +67,7 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "TP_Jeu3D_Joanna.slnx",
+    "dotnet.defaultSolution": "TP_Jeu3D.slnx",
     "csharp-dev-tools.solutionViewer.selectedWorkspaceSolutions": [
         "TP_Jeu3D.slnx"
     ]
