@@ -32650,7 +32650,7 @@ GameObject:
   - component: {fileID: 576616408}
   m_Layer: 0
   m_Name: Cam_2
-  m_TagString: MainCamera
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -45871,7 +45871,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0.132}
-  m_AnchoredPosition: {x: 129, y: -28}
+  m_AnchoredPosition: {x: 129, y: -27.999939}
   m_SizeDelta: {x: 200, y: -51}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &847843179
@@ -47319,8 +47319,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bcead8736af59544d84847973668f89c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::camera
-  cameraAllumee: {fileID: 576616407}
-  cameraDesactivee: {fileID: 2048995614}
+  cameraAllumee: {fileID: 2048995614}
+  cameraDesactivee: {fileID: 576616407}
 --- !u!64 &883844706
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -63773,6 +63773,16 @@ MonoBehaviour:
       m_Flags: 0
     m_Flags: 0
     m_Priority: 0
+  curseurAction:
+    m_Name: 
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 32e74c73-6126-44dd-bb52-b03c21bb34d7
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+    m_Priority: 0
 --- !u!1001 &1210483247
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -77858,7 +77868,7 @@ GameObject:
   - component: {fileID: 1449173932}
   m_Layer: 0
   m_Name: Cam_1
-  m_TagString: MainCamera
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -82929,8 +82939,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1534270435}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.04047722, y: 0.93620074, z: -0.32966068, w: -0.11495093}
-  m_LocalPosition: {x: 7.35, y: 4.6100006, z: 43.47}
+  m_LocalRotation: {x: -0.009436271, y: 0.96022284, z: 0.032692738, w: 0.27715403}
+  m_LocalPosition: {x: 3.1600003, y: 0.24000001, z: 37.19}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -110504,7 +110514,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bcead8736af59544d84847973668f89c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::camera
-  cameraAllumee: {fileID: 576616407}
+  cameraAllumee: {fileID: 2127044105}
   cameraDesactivee: {fileID: 2048995614}
 --- !u!64 &2062809062
 MeshCollider:
@@ -115259,7 +115269,7 @@ SceneRoots:
   - {fileID: 1457646358}
   - {fileID: 1546940530}
   - {fileID: 445851797}
-  - {fileID: 324420495}
   - {fileID: 882378838}
   - {fileID: 1525927827}
   - {fileID: 620889804}
+  - {fileID: 324420495}

@@ -18,6 +18,7 @@ public class Perso_Controlleur : MonoBehaviour
         [SerializeField] InputAction marcheAction;
         [SerializeField] InputAction AccAction;
         [SerializeField] InputAction interactAction;
+         [SerializeField] InputAction curseurAction;
         
             [Header("Calcul déplacements")]
     Vector3 deplacementTotal = Vector3.zero; // Le déplacement total du joueur, combinant le mouvement, la gravité et les forces spéciales
@@ -37,12 +38,14 @@ public class Perso_Controlleur : MonoBehaviour
 
  void OnEnable()
     {
+        curseurAction.Enable();
         marcheAction.Enable();
         AccAction.Enable();
         interactAction.Enable();
     }
     void OnDisable()
     {
+        curseurAction.Disable();
         marcheAction.Disable();
         AccAction.Disable();
         interactAction.Disable();

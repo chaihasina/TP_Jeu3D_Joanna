@@ -5,6 +5,17 @@ public class camera : MonoBehaviour
 {
     public CinemachineCamera cameraAllumee;
     public CinemachineCamera cameraDesactivee;
+   public void ChangementOrdreCam(Camera newCamera)
+    {
+         GameObject MainCam = GameObject.FindGameObjectWithTag("MainCamera");
+         if(MainCam != null)
+        {
+            MainCam.tag = "Untagged";
+            MainCam.GetComponent<Camera>().enabled = false;
+        }
+        newCamera.gameObject.tag = "MainCamera";
+        newCamera.enabled = true;
+    }
 
     void Start()
     {
