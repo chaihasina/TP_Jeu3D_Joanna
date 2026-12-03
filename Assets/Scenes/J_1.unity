@@ -53418,7 +53418,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282400864
+    rgba: 4210784
   m_fontColor: {r: 0.37647063, g: 0.2509804, b: 0.2509804, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -74758,7 +74758,7 @@ GameObject:
   - component: {fileID: 1278923107}
   - component: {fileID: 1278923106}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: Titre
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -74812,7 +74812,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282466656
+    rgba: 4276576
   m_fontColor: {r: 0.3773585, g: 0.2551323, b: 0.2551323, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -121511,6 +121511,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2040129818}
+  - component: {fileID: 2040129819}
   m_Layer: 5
   m_Name: PremiereEnigme
   m_TagString: Untagged
@@ -121541,6 +121542,28 @@ RectTransform:
   m_AnchoredPosition: {x: 0.0000076294, y: -435.91}
   m_SizeDelta: {x: 758.3262, y: 433.7757}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!95 &2040129819
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2040129817}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: ce331ada2291b3048ad8c1ec2d4ae70a, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &2040169014
 PrefabInstance:
   m_ObjectHideFlags: 0
