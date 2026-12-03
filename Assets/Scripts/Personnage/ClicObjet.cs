@@ -30,7 +30,7 @@ public class ClicObjet : MonoBehaviour
         Camera cameraPrincipale = Camera.main;
         if (cameraPrincipale == null)
         {
-            Debug.LogError("Aucune caméra tag MainCamera n'a été trouvée", this);
+            Debug.LogError("Cam Main exite ^pas", this);
             return;
         }
 
@@ -39,14 +39,14 @@ public class ClicObjet : MonoBehaviour
 
         if (Physics.Raycast(rayon, out RaycastHit touche, distanceClic))
         {
-            Debug.Log("Objet touch : " + touche.collider.name, touche.collider.gameObject);
+            Debug.Log("Objet touch : ");
             Transform objet = touche.collider.transform;
 
             while (objet != null)
             {
                 if (objet.CompareTag("journal") || objet.CompareTag("interactif"))
                 {
-                    Debug.Log("Obj détruit : " + objet.name, objet.gameObject);
+                    Debug.Log("Obj détruit");
                     Destroy(objet.gameObject);
                     break;
                 }
