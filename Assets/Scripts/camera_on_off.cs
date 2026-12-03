@@ -10,6 +10,7 @@ public class camera : MonoBehaviour
          GameObject MainCam = GameObject.FindGameObjectWithTag("MainCamera");
          if(MainCam != null)
         {
+            //boucle pour les camera quand une activé les AUTRES sde ferment
             MainCam.tag = "Untagged";
             MainCam.GetComponent<Camera>().enabled = false;
         }
