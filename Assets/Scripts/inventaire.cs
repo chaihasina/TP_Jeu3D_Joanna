@@ -18,29 +18,48 @@ public class inventaire : MonoBehaviour
 
     void Start()
     {
-        if (cranes.Count != 3 || fioles.Count != 4 || pocketwatches.Count != 3)
-        {
-            Debug.LogError("Mets 3 cranes, 4 fioles et 3 pocketwatches dans leurs listes.", this);
-        }
-
         AfficherCompteurs();
     }
 
     void OnControllerColliderHit(ControllerColliderHit collision)
     {
+        if (collision.transform.root.CompareTag("fantome"))
+        {
+            if (PerdreUnObjet())
+            {
+                AfficherCompteurs();
+                collision.transform.root.gameObject.SetActive(false);
+                Destroy(collision.transform.root.gameObject);
+            }
+
+            return;
+        }
+
         if (cranes.Remove(collision.gameObject))
         {
-            cranesRamasses++;
+            if (cranesRamasses < 3)
+            {
+                cranesRamasses++;
+            }
+
             Destroy(collision.gameObject);
         }
         else if (fioles.Remove(collision.gameObject))
         {
-            fiolesRamassees++;
+            if (fiolesRamassees < 4)
+            {
+                fiolesRamassees++;
+            }
+
             Destroy(collision.gameObject);
         }
         else if (pocketwatches.Remove(collision.gameObject))
         {
-            pocketwatchesRamasses++;
+            if (pocketwatchesRamasses < 3)
+            {
+                pocketwatchesRamasses++;
+            }
+
             Destroy(collision.gameObject);
         }
 
@@ -50,6 +69,24 @@ public class inventaire : MonoBehaviour
         {
             gestion_scene.instance.TerminerJeu();
         }
+    }
+
+    bool PerdreUnObjet()
+    {
+        List<int> categories = new List<int>();
+
+        if (cranesRamasses > 0) categories.Add(0);
+        if (fiolesRamassees > 0) categories.Add(1);
+        if (pocketwatchesRamasses > 0) categories.Add(2);
+        if (categories.Count == 0) return false;
+
+        int categorie = categories[Random.Range(0, categories.Count)];
+
+        if (categorie == 0) cranesRamasses--;
+        else if (categorie == 1) fiolesRamassees--;
+        else pocketwatchesRamasses--;
+
+        return true;
     }
 
     void AfficherCompteurs()

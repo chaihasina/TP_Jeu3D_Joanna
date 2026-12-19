@@ -12,9 +12,20 @@ public class ClicObjet : MonoBehaviour
     GameObject enigmeActive;
     GameObject journalActuel;
 
+    void Awake()
+    {
+        foreach (GameObject enigme in enigmes)
+        {
+            enigme.SetActive(false);
+        }
+    }
+
     void Start()
     {
-        messageErreur.text = "";
+        if (messageErreur != null)
+        {
+            messageErreur.text = "";
+        }
     }
 
     void Update()
@@ -43,7 +54,10 @@ public class ClicObjet : MonoBehaviour
 
         Vector2 positionSouris = Mouse.current.position.ReadValue();
         Ray rayon = cameraPrincipale.ScreenPointToRay(positionSouris);
-        messageErreur.text = "";
+        if (messageErreur != null)
+        {
+            messageErreur.text = "";
+        }
 
         if (Physics.Raycast(rayon, out RaycastHit touche, distanceClic))
         {
@@ -61,6 +75,12 @@ public class ClicObjet : MonoBehaviour
                 animationPorte.enabled = true;
                 animationPorte.Play("porte_cabin_g", 0, 0f);
             }
+            else if (objet.CompareTag("journal_arrivee"))
+            {
+                journalActuel = objet;
+                enigmeActive = enigmes[0];
+                enigmeActive.SetActive(true);
+            }
             else if (objet.CompareTag("enigmes"))
             {
                 int numeroEnigme = int.Parse(objet.name) - 1;
@@ -68,25 +88,36 @@ public class ClicObjet : MonoBehaviour
                 enigmeActive = enigmes[numeroEnigme];
                 enigmeActive.SetActive(true);
             }
-            else if (objet.CompareTag("journal") ||
-                     objet.CompareTag("journal_arrivee") ||
-                     objet.CompareTag("interactif"))
+            else if (objet.CompareTag("journal") || objet.CompareTag("interactif"))
             {
                 Destroy(objet);
             }
             else
             {
-                messageErreur.text = "Vous vous trompez !";
+                if (messageErreur != null)
+                {
+                    messageErreur.text = "Vous vous trompez !";
+                }
             }
         }
     }
 
     public void FermerLettre()
     {
+        if (enigmeActive == null)
+        {
+            return;
+        }
+
         enigmeActive.SetActive(false);
-        animationBookcase.enabled = true;
-        animationBookcase.Rebind();
-        animationBookcase.Play("porte secrete_1", 0, 0f);
+
+        if (enigmeActive == enigmes[0])
+        {
+            animationBookcase.enabled = true;
+            animationBookcase.Rebind();
+            animationBookcase.Play("porte secrete_1", 0, 0f);
+        }
+
         Destroy(journalActuel);
         enigmeActive = null;
         journalActuel = null;

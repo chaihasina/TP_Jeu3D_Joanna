@@ -18,7 +18,7 @@ public class Perso_Controlleur : MonoBehaviour
     [SerializeField] float gravite = -9.81f;
 
     [Header("Effet quand un agent approche")]
-    [SerializeField] float distanceAlerte = 5f;
+    [SerializeField] float distanceAlerte = 10f;
     [SerializeField] float pitchAlerte = 0.65f;
     [SerializeField] Color couleurAlerte = Color.red;
     [SerializeField] AudioSource audioAlerte;
@@ -80,7 +80,7 @@ public class Perso_Controlleur : MonoBehaviour
 
         ajustementsCouleur.colorFilter.overrideState = true;
         vignette.intensity.overrideState = true;
-        Camera.main.GetComponent<UniversalAdditionalCameraData>().renderPostProcessing = true;
+        ActiverPostTraitementCamera();
         StartCoroutine(SurveillerProximite());
     }
 
@@ -139,6 +139,7 @@ public class Perso_Controlleur : MonoBehaviour
     {
         while (true)
         {
+            ActiverPostTraitementCamera();
             bool agentProche = false;
             foreach (NavMeshAgent agent in agents)
             {
@@ -164,6 +165,21 @@ public class Perso_Controlleur : MonoBehaviour
             }
 
             yield return new WaitForSeconds(0.1f);
+        }
+    }
+
+    void ActiverPostTraitementCamera()
+    {
+        Camera cameraActive = Camera.main;
+        if (cameraActive == null)
+        {
+            return;
+        }
+
+        UniversalAdditionalCameraData donneesCamera = cameraActive.GetComponent<UniversalAdditionalCameraData>();
+        if (donneesCamera != null)
+        {
+            donneesCamera.renderPostProcessing = true;
         }
     }
 

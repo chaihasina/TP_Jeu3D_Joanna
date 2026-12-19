@@ -28,17 +28,12 @@ public class DeplacementNavMesh : MonoBehaviour
 
     void Update()
     {
-        if (peutBouger && agent.isActiveAndEnabled && agent.isOnNavMesh)
+        if (!peutBouger || !agent.isActiveAndEnabled || !agent.isOnNavMesh)
         {
-            GererDeplacement();
+            return;
         }
-    }
 
-    void GererDeplacement()
-    {
-        Vector3 direction = joueur.transform.position - transform.position;
-        float distance = direction.magnitude;
-
+        float distance = Vector3.Distance(transform.position, joueur.transform.position);
         if (distance < distancePoursuite)
         {
             agent.speed = vitessePoursuite;

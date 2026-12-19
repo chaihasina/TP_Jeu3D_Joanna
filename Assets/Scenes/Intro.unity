@@ -1668,6 +1668,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::gestion_scene
   etat: 0
+  texteTempsRecord: {fileID: 1625633843}
 --- !u!4 &630267613
 Transform:
   m_ObjectHideFlags: 0

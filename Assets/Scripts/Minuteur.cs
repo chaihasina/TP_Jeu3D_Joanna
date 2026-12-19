@@ -1,11 +1,10 @@
 using System.Collections;
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class Minuteur : MonoBehaviour
 {
-    const float dureeMaximale = 4f * 60f;
+    const float dureeMaximale = 20f * 60f;
     float tempsEcoule;
     TextMeshProUGUI texte;
     bool defaite;
@@ -32,7 +31,7 @@ public class Minuteur : MonoBehaviour
         {
             defaite = true;
             texte.text = "T'as perdu";
-            StartCoroutine(RetourIntro());
+            StartCoroutine(TerminerPartie());
             return;
         }
 
@@ -41,10 +40,10 @@ public class Minuteur : MonoBehaviour
         texte.text = $"Temps : {minutes:00}:{secondes:00}";
     }
 
-    IEnumerator RetourIntro()
+    IEnumerator TerminerPartie()
     {
         Perso_Controlleur personnage = FindAnyObjectByType<Perso_Controlleur>();
         yield return personnage.JouerDefaite();
-        SceneManager.LoadScene("Intro");
+        gestion_scene.instance.TerminerJeu(false);
     }
 }
