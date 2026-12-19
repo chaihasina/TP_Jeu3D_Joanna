@@ -11,6 +11,8 @@ public class inventaire : MonoBehaviour
     public TMP_Text texteCranes;
     public TMP_Text texteFioles;
     public TMP_Text textePocketwatches;
+    [SerializeField] GameObject blocage;
+    [SerializeField] TMP_Text texteMessageBlocage;
 
     int cranesRamasses;
     int fiolesRamassees;
@@ -28,10 +30,10 @@ public class inventaire : MonoBehaviour
             if (PerdreUnObjet())
             {
                 AfficherCompteurs();
-                collision.transform.root.gameObject.SetActive(false);
-                Destroy(collision.transform.root.gameObject);
             }
 
+            collision.transform.root.gameObject.SetActive(false);
+            Destroy(collision.transform.root.gameObject);
             return;
         }
 
@@ -40,6 +42,13 @@ public class inventaire : MonoBehaviour
             if (cranesRamasses < 3)
             {
                 cranesRamasses++;
+            }
+
+            if (cranesRamasses == 3)
+            {
+                blocage.SetActive(false);
+                texteMessageBlocage.text = "Vous pouvez passer en bas au stage 2.";
+                texteMessageBlocage.gameObject.SetActive(true);
             }
 
             Destroy(collision.gameObject);

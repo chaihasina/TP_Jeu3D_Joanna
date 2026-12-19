@@ -11,6 +11,7 @@ TagManager:
   - joueur
   - arrive
   - maison
+  - porte
   - porte_cabin_d
   - porte_cabin_g
   - enigmes

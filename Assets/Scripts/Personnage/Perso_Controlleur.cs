@@ -45,6 +45,8 @@ public class Perso_Controlleur : MonoBehaviour
     NavMeshAgent[] agents;
     ColorAdjustments ajustementsCouleur;
     Vignette vignette;
+    Color couleurFiltreCible = Color.white;
+    float intensiteVignetteCible;
     float pitchInitial;
     bool dashEnCours;
     bool defaiteEnCours;
@@ -87,6 +89,15 @@ public class Perso_Controlleur : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        ajustementsCouleur.colorFilter.value = Color.Lerp(
+            ajustementsCouleur.colorFilter.value,
+            couleurFiltreCible,
+            Time.deltaTime * 5f);
+        vignette.intensity.value = Mathf.Lerp(
+            vignette.intensity.value,
+            intensiteVignetteCible,
+            Time.deltaTime * 5f);
+
         if (defaiteEnCours)
         {
             return;
@@ -154,14 +165,14 @@ public class Perso_Controlleur : MonoBehaviour
             if (agentProche)
             {
                 audioAlerte.pitch = pitchAlerte;
-                ajustementsCouleur.colorFilter.value = couleurAlerte;
-                vignette.intensity.value = 0.28f;
+                couleurFiltreCible = couleurAlerte;
+                intensiteVignetteCible = Random.Range(0.2f, 0.28f);
             }
             else
             {
                 audioAlerte.pitch = pitchInitial;
-                ajustementsCouleur.colorFilter.value = Color.white;
-                vignette.intensity.value = 0f;
+                couleurFiltreCible = Color.white;
+                intensiteVignetteCible = 0f;
             }
 
             yield return new WaitForSeconds(0.1f);

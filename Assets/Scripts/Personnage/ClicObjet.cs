@@ -6,6 +6,7 @@ using TMPro;
 public class ClicObjet : MonoBehaviour
 {
     [SerializeField] float distanceClic = 1000f;
+    [SerializeField] AudioClip sonPorte;
     [SerializeField] TMP_Text messageErreur;
     [SerializeField] Animator animationBookcase;
     [SerializeField] List<GameObject> enigmes = new List<GameObject>();
@@ -54,22 +55,23 @@ public class ClicObjet : MonoBehaviour
 
         Vector2 positionSouris = Mouse.current.position.ReadValue();
         Ray rayon = cameraPrincipale.ScreenPointToRay(positionSouris);
-        if (messageErreur != null)
-        {
-            messageErreur.text = "";
-        }
 
         if (Physics.Raycast(rayon, out RaycastHit touche, distanceClic))
         {
             GameObject objet = touche.collider.gameObject;
 
-            if (objet.CompareTag("porte_cabin_d"))
+            if (objet.CompareTag("porte"))
+            {
+                AudioSource.PlayClipAtPoint(sonPorte, transform.position);
+            }
+
+            if (objet.name == "WoodCupboard03_door1")
             {
                 Animator animationPorte = objet.GetComponent<Animator>();
                 animationPorte.enabled = true;
                 animationPorte.Play("porte_cabin_d", 0, 0f);
             }
-            else if (objet.CompareTag("porte_cabin_g"))
+            else if (objet.name == "WoodCupboard03_door2")
             {
                 Animator animationPorte = objet.GetComponent<Animator>();
                 animationPorte.enabled = true;
