@@ -5,32 +5,47 @@ public class camera : MonoBehaviour
 {
     public CinemachineCamera cameraAllumee;
     public CinemachineCamera cameraDesactivee;
+    [SerializeField] bool joueurDansZoneAuDepart;
+
    public void ChangementOrdreCam(Camera newCamera)
     {
          GameObject MainCam = GameObject.FindGameObjectWithTag("MainCamera");
          if(MainCam != null)
         {
-            //boucle pour les camera quand une activé les AUTRES sde ferment
             MainCam.tag = "Untagged";
-            MainCam.GetComponent<Camera>().enabled = false;
+            MainCam.SetActive(false);
         }
+
+        newCamera.gameObject.tag = "MainCamera";
+        newCamera.gameObject.SetActive(true);
     }
 
     void Start()
     {
-        cameraAllumee.gameObject.tag = "MainCamera";
-        cameraAllumee.GetComponent<Camera>().targetDisplay = 0;
-        cameraDesactivee.GetComponent<Camera>().targetDisplay = 0;
-        cameraAllumee.GetComponent<Camera>().enabled = true;
-        cameraDesactivee.GetComponent<Camera>().enabled = false;
+        cameraAllumee.gameObject.SetActive(cameraAllumee.gameObject.CompareTag("MainCamera"));
+        cameraDesactivee.gameObject.SetActive(cameraDesactivee.gameObject.CompareTag("MainCamera"));
     }
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.tag == "joueur")
+        if (other.CompareTag("joueur") && !joueurDansZoneAuDepart)
         {
-            cameraAllumee.GetComponent<Camera>().enabled = false;
-            cameraDesactivee.GetComponent<Camera>().enabled = true;
+            cameraAllumee.gameObject.tag = "Untagged";
+            cameraAllumee.gameObject.SetActive(false);
+            cameraDesactivee.gameObject.tag = "MainCamera";
+            cameraDesactivee.gameObject.SetActive(true);
+        }
+    }
+
+    void OnTriggerExit(Collider other)
+    {
+        if (other.CompareTag("joueur") && joueurDansZoneAuDepart)
+        {
+            joueurDansZoneAuDepart = false;
+            cameraAllumee.gameObject.tag = "Untagged";
+            cameraAllumee.gameObject.SetActive(false);
+            cameraDesactivee.gameObject.tag = "MainCamera";
+            cameraDesactivee.gameObject.SetActive(true);
         }
     }
 }

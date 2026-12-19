@@ -2,15 +2,30 @@ using UnityEngine;
 
 public class PortesTeleportation : MonoBehaviour
 {
-    //POUR PLUS TARD
-    public Transform pointDeTeleportation;
+    Animator animatorPorte;
 
-    void OnTriggerEnter(Collider other)
+    void Awake()
     {
-        if (other.gameObject.tag == "joueur")
+        animatorPorte = GetComponent<Animator>();
+
+        if (animatorPorte == null)
         {
-            other.transform.position = pointDeTeleportation.position;
-            other.transform.rotation = Quaternion.LookRotation(pointDeTeleportation.forward, Vector3.up);
+            return;
         }
+
+        animatorPorte.enabled = false;
+    }
+
+    public bool DeclencherAnimation()
+    {
+        if (animatorPorte == null)
+        {
+            return false;
+        }
+
+        animatorPorte.enabled = true;
+        animatorPorte.Rebind();
+        animatorPorte.Play("porte", 0, 0f);
+        return true;
     }
 }
