@@ -3348,7 +3348,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument:
+          m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &46122319
@@ -32879,7 +32879,7 @@ GameObject:
   m_Component:
   - component: {fileID: 511210001}
   m_Layer: 0
-  m_Name: "Il doit en avoir 10 et des petites t\xE2ches"
+  m_Name: juste 3 taches
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -53239,6 +53239,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::camera
   cameraAllumee: {fileID: 2048995614}
   cameraDesactivee: {fileID: 576616407}
+  joueurDansZoneAuDepart: 0
 --- !u!64 &883844706
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -64581,6 +64582,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::camera
   cameraAllumee: {fileID: 1449173931}
   cameraDesactivee: {fileID: 576616407}
+  joueurDansZoneAuDepart: 0
 --- !u!1 &1073881634
 GameObject:
   m_ObjectHideFlags: 0
@@ -124277,6 +124279,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::camera
   cameraAllumee: {fileID: 2127044105}
   cameraDesactivee: {fileID: 2048995614}
+  joueurDansZoneAuDepart: 0
 --- !u!64 &2062809062
 MeshCollider:
   m_ObjectHideFlags: 0
