@@ -19,19 +19,10 @@ public class DeplacementNavMesh : MonoBehaviour
     [SerializeField] float vitesseRotation = 200f;
     Vector3 positionInitiale;
 
-    [Header("Composants")]
-    [SerializeField] Animator animator;
-
     void Start()
     {
         agent = GetComponent<NavMeshAgent>();
         agent.angularSpeed = vitesseRotation;
-
-        if (animator == null)
-        {
-            animator = GetComponentInChildren<Animator>();
-        }
-
         positionInitiale = transform.position;
     }
 
@@ -57,11 +48,6 @@ public class DeplacementNavMesh : MonoBehaviour
         {
             agent.speed = vitesseRetour;
             agent.SetDestination(positionInitiale);
-        }
-
-        if (animator != null)
-        {
-            animator.SetFloat("vitesse", agent.velocity.magnitude);
         }
     }
 

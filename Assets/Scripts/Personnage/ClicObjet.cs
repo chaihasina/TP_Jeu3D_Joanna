@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
@@ -7,8 +8,9 @@ public class ClicObjet : MonoBehaviour
     [SerializeField] float distanceClic = 1000f;
     [SerializeField] TMP_Text messageErreur;
     [SerializeField] Animator animationBookcase;
-    [SerializeField] GameObject premiereEnigme;
-    GameObject journalArrivee;
+    [SerializeField] List<GameObject> enigmes = new List<GameObject>();
+    GameObject enigmeActive;
+    GameObject journalActuel;
 
     void Start()
     {
@@ -19,7 +21,7 @@ public class ClicObjet : MonoBehaviour
     {
         if (!Mouse.current.leftButton.wasPressedThisFrame ||
             gestion_scene.instance.etat != EtatJeu.jeu ||
-            premiereEnigme.activeInHierarchy)
+            (enigmeActive != null && enigmeActive.activeInHierarchy))
         {
             return;
         }
@@ -49,18 +51,26 @@ public class ClicObjet : MonoBehaviour
 
             if (objet.CompareTag("porte_cabin_d"))
             {
-                objet.GetComponent<Animator>().Play("porte_cabin_d", 0, 0f);
+                Animator animationPorte = objet.GetComponent<Animator>();
+                animationPorte.enabled = true;
+                animationPorte.Play("porte_cabin_d", 0, 0f);
             }
             else if (objet.CompareTag("porte_cabin_g"))
             {
-                objet.GetComponent<Animator>().Play("porte_cabin_g", 0, 0f);
+                Animator animationPorte = objet.GetComponent<Animator>();
+                animationPorte.enabled = true;
+                animationPorte.Play("porte_cabin_g", 0, 0f);
             }
-            else if (objet.CompareTag("journal_arrivee"))
+            else if (objet.CompareTag("enigmes"))
             {
-                journalArrivee = objet;
-                premiereEnigme.SetActive(true);
+                int numeroEnigme = int.Parse(objet.name) - 1;
+                journalActuel = objet;
+                enigmeActive = enigmes[numeroEnigme];
+                enigmeActive.SetActive(true);
             }
-            else if (objet.CompareTag("journal") || objet.CompareTag("interactif"))
+            else if (objet.CompareTag("journal") ||
+                     objet.CompareTag("journal_arrivee") ||
+                     objet.CompareTag("interactif"))
             {
                 Destroy(objet);
             }
@@ -73,10 +83,12 @@ public class ClicObjet : MonoBehaviour
 
     public void FermerLettre()
     {
-        premiereEnigme.SetActive(false);
+        enigmeActive.SetActive(false);
         animationBookcase.enabled = true;
         animationBookcase.Rebind();
         animationBookcase.Play("porte secrete_1", 0, 0f);
-        Destroy(journalArrivee);
+        Destroy(journalActuel);
+        enigmeActive = null;
+        journalActuel = null;
     }
 }

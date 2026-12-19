@@ -13,6 +13,8 @@ TagManager:
   - maison
   - porte_cabin_d
   - porte_cabin_g
+  - enigmes
+  - fantome
   layers:
   - Default
   - TransparentFX
