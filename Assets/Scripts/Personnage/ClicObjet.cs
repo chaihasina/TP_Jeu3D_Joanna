@@ -4,9 +4,9 @@ using TMPro;
 
 public class ClicObjet : MonoBehaviour
 {
-    [SerializeField] float distanceClic = 5f;
+    [SerializeField] float distanceClic = 1000f;
     [SerializeField] TMP_Text messageErreur;
-    [SerializeField] PortesTeleportation porteArrivee;
+    [SerializeField] Animator animationBookcase;
     [SerializeField] GameObject premiereEnigme;
     GameObject journalArrivee;
 
@@ -66,7 +66,9 @@ public class ClicObjet : MonoBehaviour
     public void FermerLettre()
     {
         premiereEnigme.SetActive(false);
-        porteArrivee.DeclencherAnimation();
+        animationBookcase.enabled = true;
+        animationBookcase.Rebind();
+        animationBookcase.Play("porte secrete_1", 0, 0f);
         Destroy(journalArrivee);
     }
 }

@@ -14583,7 +14583,6 @@ GameObject:
   - component: {fileID: 221431393}
   - component: {fileID: 221431392}
   - component: {fileID: 221431395}
-  - component: {fileID: 221431396}
   m_Layer: 0
   m_Name: Door
   m_TagString: teleport
@@ -14706,18 +14705,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &221431396
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 221431390}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 87ceec60e2f53f14d9989701e14144be, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PortesTeleportation
 --- !u!1 &222794408
 GameObject:
   m_ObjectHideFlags: 0
@@ -43959,7 +43946,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 682959894}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: b46b5f832a9d7fd428ef9eabe84667ec, type: 2}
   m_CullingMode: 0
@@ -71943,9 +71930,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f83410ede40fcb44ea37a664d024c2bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClicObjet
-  distanceClic: 5
+  distanceClic: 1000
   messageErreur: {fileID: 895169848}
-  porteArrivee: {fileID: 221431396}
+  animationBookcase: {fileID: 682959896}
   premiereEnigme: {fileID: 2040129817}
 --- !u!114 &1209161152
 MonoBehaviour:
