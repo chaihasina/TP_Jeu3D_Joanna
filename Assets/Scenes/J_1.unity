@@ -71961,6 +71961,11 @@ MonoBehaviour:
   vitesseDeplacement: 4
   vitesseRotation: 98.6
   gravite: -19.7
+  distanceAlerte: 5
+  pitchAlerte: 0.65
+  couleurAlerte: {r: 1, g: 0, b: 0, a: 1}
+  audioAlerte: {fileID: 620889803}
+  volumeProximite: {fileID: 1954412553}
   marcheAction:
     m_Name: Marche
     m_Type: 0

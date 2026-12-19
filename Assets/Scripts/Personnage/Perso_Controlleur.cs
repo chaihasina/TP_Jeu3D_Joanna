@@ -2,6 +2,9 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using System.Collections;
+using UnityEngine.AI;
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.Universal;
 
 public class Perso_Controlleur : MonoBehaviour
 {
@@ -14,12 +17,19 @@ public class Perso_Controlleur : MonoBehaviour
     [SerializeField] float vitesseRotation = 200f;
     [SerializeField] float gravite = -9.81f;
 
+    [Header("Effet quand un agent approche")]
+    [SerializeField] float distanceAlerte = 5f;
+    [SerializeField] float pitchAlerte = 0.65f;
+    [SerializeField] Color couleurAlerte = Color.red;
+    [SerializeField] AudioSource audioAlerte;
+    [SerializeField] Volume volumeProximite;
+
          [Header("Déplacement")]
         [SerializeField] InputAction marcheAction;
         [SerializeField] InputAction AccAction;
         [SerializeField] InputAction interactAction;
          [SerializeField] InputAction curseurAction;
-        
+
             [Header("Calcul déplacements")]
     Vector3 deplacementTotal = Vector3.zero; // Le déplacement total du joueur, combinant le mouvement, la gravité et les forces spéciales
     Vector3 deplacementGeneral = Vector3.zero; // Le déplacement calculé à partir des entrées du joueur
@@ -32,6 +42,10 @@ public class Perso_Controlleur : MonoBehaviour
    // InteractionJoueur interactionJoueur;
     CharacterController characterController;
     Animator animator;
+    NavMeshAgent[] agents;
+    ColorAdjustments ajustementsCouleur;
+    Vignette vignette;
+    float pitchInitial;
     bool dashEnCours;
     bool defaiteEnCours;
     float vitesseVerticale;
@@ -43,6 +57,7 @@ public class Perso_Controlleur : MonoBehaviour
         AccAction.Enable();
         interactAction.Enable();
     }
+
     void OnDisable()
     {
         curseurAction.Disable();
@@ -56,6 +71,17 @@ public class Perso_Controlleur : MonoBehaviour
     {
         characterController = GetComponent<CharacterController>();
         animator = GetComponentInChildren<Animator>();
+        agents = FindObjectsByType<NavMeshAgent>();
+        pitchInitial = audioAlerte.pitch;
+
+        VolumeProfile profil = volumeProximite.profile;
+        ajustementsCouleur = profil.Add<ColorAdjustments>(true);
+        vignette = profil.Add<Vignette>(true);
+
+        ajustementsCouleur.colorFilter.overrideState = true;
+        vignette.intensity.overrideState = true;
+        Camera.main.GetComponent<UniversalAdditionalCameraData>().renderPostProcessing = true;
+        StartCoroutine(SurveillerProximite());
     }
 
     // Update is called once per frame
@@ -107,6 +133,38 @@ public class Perso_Controlleur : MonoBehaviour
             vitesseAnimation = 6f;
         }
         animator.SetFloat("vitesse", vitesseAnimation, 0.12f, Time.deltaTime);
+    }
+
+    IEnumerator SurveillerProximite()
+    {
+        while (true)
+        {
+            bool agentProche = false;
+            foreach (NavMeshAgent agent in agents)
+            {
+                if (agent != null && agent.isActiveAndEnabled &&
+                    Vector3.Distance(transform.position, agent.transform.position) < distanceAlerte)
+                {
+                    agentProche = true;
+                    break;
+                }
+            }
+
+            if (agentProche)
+            {
+                audioAlerte.pitch = pitchAlerte;
+                ajustementsCouleur.colorFilter.value = couleurAlerte;
+                vignette.intensity.value = 0.28f;
+            }
+            else
+            {
+                audioAlerte.pitch = pitchInitial;
+                ajustementsCouleur.colorFilter.value = Color.white;
+                vignette.intensity.value = 0f;
+            }
+
+            yield return new WaitForSeconds(0.1f);
+        }
     }
 
     IEnumerator FaireDash()
