@@ -47,7 +47,15 @@ public class ClicObjet : MonoBehaviour
         {
             GameObject objet = touche.collider.gameObject;
 
-            if (objet.CompareTag("journal_arrivee"))
+            if (objet.CompareTag("porte_cabin_d"))
+            {
+                objet.GetComponent<Animator>().Play("porte_cabin_d", 0, 0f);
+            }
+            else if (objet.CompareTag("porte_cabin_g"))
+            {
+                objet.GetComponent<Animator>().Play("porte_cabin_g", 0, 0f);
+            }
+            else if (objet.CompareTag("journal_arrivee"))
             {
                 journalArrivee = objet;
                 premiereEnigme.SetActive(true);

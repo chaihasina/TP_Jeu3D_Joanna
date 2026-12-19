@@ -11,6 +11,8 @@ TagManager:
   - joueur
   - arrive
   - maison
+  - porte_cabin_d
+  - porte_cabin_g
   layers:
   - Default
   - TransparentFX
