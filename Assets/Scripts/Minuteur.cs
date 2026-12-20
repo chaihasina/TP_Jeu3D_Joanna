@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class Minuteur : MonoBehaviour
 {
-    const float dureeMaximale = 20f * 60f;
+    const float dureeMaximale = 10f * 60f;
     float tempsEcoule;
     TextMeshProUGUI texte;
     bool defaite;

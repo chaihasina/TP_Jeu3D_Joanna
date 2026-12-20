@@ -47,6 +47,12 @@ public class gestion_scene : MonoBehaviour
         SceneManager.LoadScene("J_1");
     }
 
+    public void RetourIntro()
+    {
+        etat = EtatJeu.menu;
+        SceneManager.LoadScene("Intro");
+    }
+
     public void TerminerJeu(bool victoire = true)
     {
         float tempsEcoule = Time.timeSinceLevelLoad;

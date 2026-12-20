@@ -22,7 +22,7 @@ public class AffichageFin : MonoBehaviour
         {
             PlayerPrefs.SetString("MessageFin", "Vous êtes sortis du manoir!");
         }
-        else if (tempsEcoule <= 15f * 60f)
+        else if (tempsEcoule <= 10f * 60f)
         {
             PlayerPrefs.SetString("MessageFin", "Bravo !");
         }
