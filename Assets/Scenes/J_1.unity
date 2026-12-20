@@ -75967,6 +75967,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClicObjet
   distanceClic: 1000
+  sonClicGeneral: {fileID: 8300000, guid: 9fc74a119f644ba4e9d6ed25af2db8dd, type: 3}
+  sonClicReussi: {fileID: 8300000, guid: 5ef0e6eafd95d5f48862b04e1fb65380, type: 3}
+  sonEnigme: {fileID: 8300000, guid: 3a8df3fa38498fc41bedb72a298d43c0, type: 3}
   sonPorte: {fileID: 8300000, guid: 8d30c005edd44864cb73724e2e9432af, type: 3}
   messageErreur: {fileID: 111232820}
   animationBookcase: {fileID: 682959896}

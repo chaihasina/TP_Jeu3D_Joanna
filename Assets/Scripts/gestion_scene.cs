@@ -52,26 +52,7 @@ public class gestion_scene : MonoBehaviour
         float tempsEcoule = Time.timeSinceLevelLoad;
         etat = EtatJeu.fin;
         PlayerPrefs.SetFloat("TempsFin", tempsEcoule);
-
-        if (victoire && (!PlayerPrefs.HasKey("TempsRecord") ||
-            tempsEcoule < PlayerPrefs.GetFloat("TempsRecord")))
-        {
-            PlayerPrefs.SetFloat("TempsRecord", tempsEcoule);
-        }
-
-        if (tempsEcoule < 8f * 60f)
-        {
-            PlayerPrefs.SetString("MessageFin", "Vous êtes un as !");
-        }
-        else if (tempsEcoule <= 15f * 60f)
-        {
-            PlayerPrefs.SetString("MessageFin", "Bravo !");
-        }
-        else
-        {
-            PlayerPrefs.SetString("MessageFin", "Vous auriez pu faire mieux.");
-        }
-
+        PlayerPrefs.SetInt("Victoire", victoire ? 1 : 0);
         PlayerPrefs.Save();
         SceneManager.LoadScene("Fin");
     }

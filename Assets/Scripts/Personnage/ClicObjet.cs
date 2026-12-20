@@ -3,18 +3,25 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
 
+[RequireComponent(typeof(AudioSource))]
 public class ClicObjet : MonoBehaviour
 {
     [SerializeField] float distanceClic = 1000f;
+    [SerializeField] AudioClip sonClicGeneral;
+    [SerializeField] AudioClip sonClicReussi;
+    [SerializeField] AudioClip sonEnigme;
     [SerializeField] AudioClip sonPorte;
     [SerializeField] TMP_Text messageErreur;
     [SerializeField] Animator animationBookcase;
     [SerializeField] List<GameObject> enigmes = new List<GameObject>();
+    AudioSource audioSource;
     GameObject enigmeActive;
     GameObject journalActuel;
 
     void Awake()
     {
+        audioSource = GetComponent<AudioSource>();
+
         foreach (GameObject enigme in enigmes)
         {
             enigme.SetActive(false);
@@ -37,6 +44,8 @@ public class ClicObjet : MonoBehaviour
         {
             return;
         }
+
+        JouerSon(sonClicGeneral);
 
         Camera cameraPrincipale = Camera.main;
         if (cameraPrincipale == null)
@@ -62,7 +71,7 @@ public class ClicObjet : MonoBehaviour
 
             if (objet.CompareTag("porte"))
             {
-                AudioSource.PlayClipAtPoint(sonPorte, transform.position);
+                JouerSon(sonPorte);
             }
 
             if (objet.name == "WoodCupboard03_door1")
@@ -77,22 +86,18 @@ public class ClicObjet : MonoBehaviour
                 animationPorte.enabled = true;
                 animationPorte.Play("porte_cabin_g", 0, 0f);
             }
-            else if (objet.CompareTag("journal_arrivee"))
-            {
-                journalActuel = objet;
-                enigmeActive = enigmes[0];
-                enigmeActive.SetActive(true);
-            }
             else if (objet.CompareTag("enigmes"))
             {
                 int numeroEnigme = int.Parse(objet.name) - 1;
                 journalActuel = objet;
                 enigmeActive = enigmes[numeroEnigme];
                 enigmeActive.SetActive(true);
+                JouerSon(sonEnigme);
             }
             else if (objet.CompareTag("journal") || objet.CompareTag("interactif"))
             {
                 Destroy(objet);
+                JouerSon(sonClicReussi);
             }
             else
             {
@@ -101,6 +106,14 @@ public class ClicObjet : MonoBehaviour
                     messageErreur.text = "Vous vous trompez !";
                 }
             }
+        }
+    }
+
+    void JouerSon(AudioClip son)
+    {
+        if (son != null)
+        {
+            audioSource.PlayOneShot(son);
         }
     }
 
