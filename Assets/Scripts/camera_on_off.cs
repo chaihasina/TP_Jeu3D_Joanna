@@ -30,10 +30,7 @@ public class camera : MonoBehaviour
     {
         if (other.CompareTag("joueur") && !joueurDansZoneAuDepart)
         {
-            cameraAllumee.gameObject.tag = "Untagged";
-            cameraAllumee.gameObject.SetActive(false);
-            cameraDesactivee.gameObject.tag = "MainCamera";
-            cameraDesactivee.gameObject.SetActive(true);
+            InverserCamera();
         }
     }
 
@@ -42,10 +39,25 @@ public class camera : MonoBehaviour
         if (other.CompareTag("joueur") && joueurDansZoneAuDepart)
         {
             joueurDansZoneAuDepart = false;
+            InverserCamera();
+        }
+    }
+
+    void InverserCamera()
+    {
+        if (cameraAllumee.gameObject.CompareTag("MainCamera"))
+        {
             cameraAllumee.gameObject.tag = "Untagged";
             cameraAllumee.gameObject.SetActive(false);
             cameraDesactivee.gameObject.tag = "MainCamera";
             cameraDesactivee.gameObject.SetActive(true);
+        }
+        else
+        {
+            cameraDesactivee.gameObject.tag = "Untagged";
+            cameraDesactivee.gameObject.SetActive(false);
+            cameraAllumee.gameObject.tag = "MainCamera";
+            cameraAllumee.gameObject.SetActive(true);
         }
     }
 }
